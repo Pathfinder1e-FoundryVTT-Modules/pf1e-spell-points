@@ -1,0 +1,47 @@
+{
+  "_id": "DcxCstxrvCPOKpuz",
+  "name": "Ring of Wizardry IV (Spell Points)",
+  "type": "equipment",
+  "img": "icons/equipment/finger/ring-ball-gold-pink.webp",
+  "system": {
+    "subType": "wondrous",
+    "slot": "ring",
+    "cl": 20,
+    "aura": {
+      "school": "misc"
+    },
+    "price": {
+      "base": 100000,
+      "unit": "gp"
+    },
+    "creation": {
+      "cost": {
+        "value": 50000,
+        "unit": "gp"
+      },
+      "description": "<p>Forge Ring, <em>limited wish</em></p>"
+    },
+    "description": {
+      "value": "<p>The 4th-level spells of a wearer who casts with spell points cause no eldritch dissonance.</p>",
+      "instructions": "<p>Applied automatically while the ring is equipped.</p>"
+    },
+    "unidentified": {
+      "name": "Ring",
+      "price": {
+        "base": 0,
+        "unit": "gp"
+      }
+    },
+    "hp": {
+      "base": 2
+    },
+    "equipped": false,
+    "quantity": 1
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "feature": "ringOfWizardry",
+      "level": 4
+    }
+  }
+}

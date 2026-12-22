@@ -1,0 +1,25 @@
+{
+  "_id": "S1GEYMKKeWWYqQM3",
+  "name": "Infused Channel",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/improved-channel.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Spell points strengthen channeled energy",
+      "value": "<p><strong>Prerequisites</strong>: Wis 13, 1 level in a class that grants a spell point pool, channel energy class feature.</p><p><strong>Benefits</strong>: When you channel energy, you can spend spell points from your open or reserve pool on these effects:</p><ul><li>2 points: the radius increases by 5 feet. This can be bought several times.</li><li>1 point: the energy heals or deals 1 more point of damage. This can be bought several times.</li><li>5 points: positive energy both heals the living and harms undead, or negative energy both harms the living and heals undead.</li></ul><p>You can not spend more than half your caster level (rounded up) on one use. Points from the reserve pool carry the same risk of fatigue as casting a spell.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 1,
+        "max": "ceil(@cl / 2)"
+      }
+    }
+  }
+}

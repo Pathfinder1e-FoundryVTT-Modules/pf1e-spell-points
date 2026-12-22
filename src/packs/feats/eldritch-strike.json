@@ -1,0 +1,26 @@
+{
+  "_id": "chG1TGGMGg7UuY1Y",
+  "name": "Eldritch Strike",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/arcane-strike.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Energy damage with Arcane Strike",
+      "value": "<p><strong>Prerequisites</strong>: Arcane Strike, ability to cast arcane spells, 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: When you use Arcane Strike, you can spend up to as many spell points as its damage bonus as part of the same swift action. Each point adds 1d3 points of cold, electricity or fire damage, or 1d2 points of acid or sonic damage to your weapon for as long as Arcane Strike lasts.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet.</p>"
+    },
+    "tags": [
+      "Combat",
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 1,
+        "max": "min(5, 1 + floor(@cl / 5))"
+      }
+    }
+  }
+}

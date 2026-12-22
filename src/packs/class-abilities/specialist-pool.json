@@ -1,0 +1,23 @@
+{
+  "_id": "FudcAa5tqhtxbTey",
+  "name": "Specialist Pool",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-star-pentagon-blue.webp",
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Wizard"
+      ]
+    },
+    "description": {
+      "value": "<p>A wizard who specializes in a school of magic has a specialist pool with spell points equal to their wizard level. It only pays for spells of this school, can be combined with other points, and never causes fatigue.</p><p>Spells of the wizard's opposition schools have double the normal base cost.</p>",
+      "instructions": "<p>Adding this ability creates the pool. Choose its school in the options of your spellcasting, and select the opposition schools there as well.</p>"
+    }
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "pool": "specialist"
+    }
+  }
+}

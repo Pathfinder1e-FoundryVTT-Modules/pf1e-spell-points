@@ -1,0 +1,23 @@
+{
+  "_id": "yk3e2MBNZiGKuhxl",
+  "name": "Domain Pool",
+  "type": "feat",
+  "img": "icons/magic/holy/prayer-hands-glowing-yellow-white.webp",
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>The cleric has a domain pool with spell points equal to their cleric level. It only pays for domain spells, can be combined with other points, and never causes fatigue. The cleric is always attuned to their domain spells.</p>",
+      "instructions": "<p>Clerics have this pool from the start. Mark the spells as domain spells in their details.</p>"
+    }
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "pool": "domain"
+    }
+  }
+}

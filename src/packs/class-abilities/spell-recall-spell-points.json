@@ -1,0 +1,31 @@
+{
+  "_id": "7AeDACr7sSsyRLew",
+  "name": "Spell Recall (Spell Points)",
+  "type": "feat",
+  "img": "systems/pf1/icons/spells/evil-eye-eerie-1.jpg",
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, the magus learns to clear their aura of eldritch dissonance. As a swift action, they can spend 1 point of their arcane pool to reset the cost of one magus spell cast that day to its base cost.</p>",
+      "instructions": "<p>Choose the spell with <em>Remove Dissonance</em> on the Spells tab, and subtract the point from the arcane pool.</p>"
+    },
+    "actions": {
+      "ekpvdGsCf0A9POyX": {
+        "_id": "ekpvdGsCf0A9POyX",
+        "name": "Use",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        }
+      }
+    }
+  }
+}

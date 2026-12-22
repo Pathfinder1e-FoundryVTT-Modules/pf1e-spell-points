@@ -1,0 +1,22 @@
+{
+  "_id": "jZwOKP21W4XsAN5i",
+  "name": "Mystic Resilience",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/iron-will.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "+3 on Will saves against fatigue from casting",
+      "value": "<p><strong>Prerequisites</strong>: 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: You gain a +3 bonus on Will saves against fatigue and exhaustion from using points of your reserve pool.</p>",
+      "instructions": "<p>Applied automatically.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "feature": "mysticResilience"
+    }
+  }
+}

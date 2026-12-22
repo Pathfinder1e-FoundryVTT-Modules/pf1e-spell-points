@@ -1,0 +1,22 @@
+{
+  "_id": "wdQJlX7djZYQLXBz",
+  "name": "Spell Eater",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/spellbreaker.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Absorb spell points from resisted spells",
+      "value": "<p><strong>Prerequisites</strong>: Ability to cast dispel magic, 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: When you counterspell a spell, or roll a natural 20 on a save against a spell and take no effect from it, you gain temporary spell points equal to half the spell's level, up to half your caster level. They join your open pool or a special pool and are spent before its other points.</p><p>Unused temporary points fade at a rate of 1 per hour. You can not gain more of them per day than your caster level.</p>",
+      "instructions": "<p>Adding this feat creates a pool of temporary points. Enter gained and faded points there.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "pool": "spellEater"
+    }
+  }
+}

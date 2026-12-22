@@ -1,0 +1,17 @@
+{
+  "_id": "xZOjXaWwqPXbGQhF",
+  "name": "Eldritch Focus",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/spell-focus.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "One spell is cheaper to cast",
+      "value": "<p><strong>Prerequisites</strong>: Ability to cast 2nd-level spells, 3 levels in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: Select one spell of 2nd level or higher that you know. If you are a preparation spellcaster, each repeated casting of it increases its cost by only 1 point, like for a spontaneous spellcaster. If you are a spontaneous spellcaster, its cost is reduced by 2.</p><p><strong>Special</strong>: You can take this feat several times. Each time, it applies to a different spell.</p>",
+      "instructions": "<p>Check <em>Eldritch Focus</em> in the details of the chosen spell. The reduction for spontaneous spellcasters can be changed in the module settings.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "A0vVmJD0iFZtqoNs",
+  "name": "Cooperative Casting",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/improved-familiar.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Pay part of an adjacent ally's spell",
+      "value": "<p><strong>Prerequisites</strong>: 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: As a full-round action, you prepare to assist an adjacent spellcaster. When that character casts a spell before your next turn, you can spend 1 spell point from your open pool as an immediate action. The spell costs your ally 1 point less. Points from your reserve pool or any other source can not be used.</p><p>If your ally has this feat too, you can pay up to half of the spell's cost this way.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet.</p><p>Your ally enters the points as a negative <em>cost adjustment</em> in the attack dialog of the spell.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 1
+      }
+    }
+  }
+}

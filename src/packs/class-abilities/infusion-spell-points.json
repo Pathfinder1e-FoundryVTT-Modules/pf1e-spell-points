@@ -1,0 +1,21 @@
+{
+  "_id": "MdG7RdEUY7xjMFlZ",
+  "name": "Infusion (Spell Points)",
+  "type": "feat",
+  "img": "systems/pf1/icons/items/potions/unique-3.jpg",
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Alchemist"
+      ]
+    },
+    "description": {
+      "value": "<p>When the alchemist creates an extract, they can infuse it with additional magic. The extract keeps working after the alchemist sets it down, and anyone can drink it to gain its effects. As long as it exists, the alchemist can not regain the extract points used to create it.</p>",
+      "instructions": "<p>Enter the points of all existing infusions as <em>Bound points</em> in the options of your spellcasting. Resting does not restore that many points.</p>"
+    },
+    "tags": [
+      "Alchemist Discovery"
+    ]
+  }
+}

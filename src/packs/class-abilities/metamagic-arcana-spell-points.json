@@ -1,0 +1,17 @@
+{
+  "_id": "Ez6cGJ9AvK5OOaMA",
+  "name": "Metamagic Arcana (Spell Points)",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/empower-spell.jpg",
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>When the magus uses spell combat, they can spend 1 point of their arcane pool to apply a metamagic feat to a spell with a casting time of 1 standard action without increasing its casting time.</p>"
+    }
+  }
+}

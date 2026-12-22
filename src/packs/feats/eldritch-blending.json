@@ -1,0 +1,22 @@
+{
+  "_id": "RwnDVZkmpTYy2hgU",
+  "name": "Eldritch Blending",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/greater-spell-focus.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Share open and reserve pools between classes",
+      "value": "<p><strong>Prerequisites</strong>: Levels in more than one class that grants a spell point pool.</p><p><strong>Benefits</strong>: All your open pools form a single open pool, and all your reserve pools form a single reserve pool. Both can pay for any spell you can cast with spell points. Other pools, such as a domain pool or a bonded item pool, stay separate.</p>",
+      "instructions": "<p>Applied automatically. Spells use the points of their own class first.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "feature": "eldritchBlending"
+    }
+  }
+}

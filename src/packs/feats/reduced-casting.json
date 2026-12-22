@@ -1,0 +1,22 @@
+{
+  "_id": "jfxXQ3lDqSjNKbAH",
+  "name": "Reduced Casting",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/still-spell.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Cast weaker spells for 1 point less",
+      "value": "<p><strong>Prerequisites</strong>: Caster level 2nd, 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: You can cast a spell at half your caster level. Its save DC is reduced by 1, and it costs 1 spell point less (minimum 1). This only works for spells with an effect that depends on caster level, such as range, duration, targets or damage.</p><p><strong>Special</strong>: This feat is only needed if the GM makes the optional rule for reduced caster levels available as a feat.</p>",
+      "instructions": "<p>Set <em>Reduced caster level</em> to <em>With the feat</em> in the module settings. The option then appears in the attack dialog of spells.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "feature": "reducedCasting"
+    }
+  }
+}

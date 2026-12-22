@@ -1,0 +1,21 @@
+{
+  "_id": "s2OFjqH3eUeSPN8g",
+  "name": "Favored Class Bonus: Bard",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/extra-performance.png",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>Select a spell you know that is not of your highest spell level. It causes no eldritch dissonance if you cast it while maintaining a bardic performance.</p>",
+      "instructions": "<p>Set the dissonance of the spell to <em>None</em> while performing.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

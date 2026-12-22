@@ -1,0 +1,23 @@
+{
+  "_id": "Qu2tbRBWWRHo4s8k",
+  "name": "Bonded Item Pool",
+  "type": "feat",
+  "img": "icons/equipment/finger/ring-band-studded-gold-blue.webp",
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Wizard"
+      ]
+    },
+    "description": {
+      "value": "<p>A wizard with a bonded item has a bonded item pool with 1 spell point + the level of their highest-level wizard spell. It pays for any spell the wizard knows and never causes fatigue, but it must pay the full cost. It can not be combined with other points.</p>",
+      "instructions": "<p>Adding this ability creates the pool. Choose it in the attack dialog of a spell.</p>"
+    }
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "pool": "bonded"
+    }
+  }
+}

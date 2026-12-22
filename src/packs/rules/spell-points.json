@@ -1,0 +1,118 @@
+{
+  "_id": "ukdaFTO6MZBWrtgS",
+  "name": "Spell Points",
+  "pages": [
+    {
+      "_id": "x7ErHsbhVOc63Iua",
+      "name": "Spell Points",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Spellcasters with spell points do not use spell slots. They cast every spell they have prepared, attuned to or know as long as they can pay for it.</p><h2>Cost</h2><p>A spell of 1st level or higher costs 1 spell point + its level.</p><table><tbody><tr><th>Spell level</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr><tr><td>Spell points</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr></tbody></table><h2>Bonus points</h2><p>Characters add the modifier of their spellcasting ability to their spell points, up to the level of the highest spell they can cast.</p><h2>Cantrips and orisons</h2><p>0-level spells cost nothing. Spontaneous spellcasters need at least 1 spell point left to cast them. For preparation spellcasters, each prepared 0-level spell reduces the spell points regained by 1.</p>"
+      },
+      "sort": 100000
+    },
+    {
+      "_id": "Xkr2M4nXKVWNzbHe",
+      "name": "Open and Reserve Pool",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Half of the spell points are the open pool, the rest is the reserve pool. Points of the open pool are spent first and without risk.</p><p>A spell that uses points of the reserve pool requires a Will save (DC 10 + points spent from the reserve pool). On a failure, the character is fatigued, a fatigued character is exhausted, and an exhausted one falls unconscious.</p><p>This fatigue lasts until the reserve pool is full again. Effects that would remove it only suppress it for 5 minutes per caster level.</p><h2>Immunity to fatigue</h2><p>Either the conditions affect immune creatures as well, or such creatures have only 75% of their spell points, all of them in the open pool. The GM chooses one of these in the module settings.</p><h2>Special pools</h2><p>Domain, specialist and bonded item pools, and those of feats and favored class bonuses, are tracked separately and never cause fatigue.</p>"
+      },
+      "sort": 200000
+    },
+    {
+      "_id": "XzzDnFX4QiITWtR9",
+      "name": "Eldritch Dissonance",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Each time a spell is cast again before the spell points are regained, its cost increases: by its level for preparation spellcasters, and by 1 for spontaneous ones.</p><p>For example, <em>fireball</em> costs a wizard 4 spell points, then 7, then 10. The same spell costs a sorcerer 4, 5 and 6 points.</p><p>Regaining spell points removes all dissonance. Characters who learn spells from a source such as a spellbook or familiar need access to it, or the dissonance remains.</p>"
+      },
+      "sort": 300000
+    },
+    {
+      "_id": "5dVWidL4fGwQkRQy",
+      "name": "Metamagic",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Metamagic is chosen when a spell is cast. Each level that it adds costs 1 spell point. The resulting level can not be higher than the highest spell level the character can cast.</p><p>A spell with metamagic is still the same spell for dissonance, which always uses the original level.</p><p>A casting time of a standard action becomes a full-round action, and longer casting times increase by a full-round action. Quicken Spell is the exception.</p>"
+      },
+      "sort": 400000
+    },
+    {
+      "_id": "L56MY33ltv8tANDO",
+      "name": "Divine Attunement",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>Divine preparation spellcasters attune to their spells when they regain their spell points. For each spell level, they can attune to as many spells as their full spellcasting ability score.</p><p>Domain spells, and the spells a cleric or druid can cast spontaneously, are always available and do not count.</p>"
+      },
+      "sort": 500000
+    },
+    {
+      "_id": "JTaOVstlolEqg7BW",
+      "name": "Regaining Spell Points",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<ul><li><strong>Arcane preparation spellcasters</strong> need 8 hours of rest and 1 hour of study.</li><li><strong>Arcane spontaneous spellcasters</strong> need 8 hours of rest and 15 minutes of concentration.</li><li><strong>Divine spellcasters</strong> need 1 hour of prayer or meditation at a fixed time of the day.</li></ul><p>Spell points can be regained once per day. Points spent within the last 8 hours are not regained. This limit can be turned on in the module settings and requires a world clock that is kept up to date.</p>"
+      },
+      "sort": 600000
+    },
+    {
+      "_id": "uOT67y57jIBUSTBo",
+      "name": "Optional Rules",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The GM decides if these rules are used, and turns them on in the module settings.</p><h2>Overcasting</h2><p>Characters can cast spells without enough spell points. The first time, they become fatigued, the second time exhausted. Each time, they must succeed on a Fortitude save (DC 15 + missing spell points + number of spells cast since running out of points) or die.</p><h2>Reduced caster level</h2><p>A character with a caster level of at least 2 can cast a spell at half that level. Its save DC drops by 1, and it costs 1 spell point less (minimum 1). This can be available to everyone or require a feat.</p>"
+      },
+      "sort": 700000
+    },
+    {
+      "_id": "aAwJB5N6ezOzZycb",
+      "name": "Archetypes and Other Classes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Diminished spellcasting</h2><p>Archetypes with diminished spellcasting reduce the spell points by the cost of one spell of each level the character can cast.</p><h2>Prestige classes</h2><p>Levels that increase spells per day also count for spell points. Enter them as class level offset of the spellcasting.</p><h2>Multiclass characters</h2><p>Each class has its own pools. The Eldritch Blending feat combines them.</p><h2>Classes without a table</h2><p>A class with the same spells per day as one of the base classes uses its table. Otherwise, the points are a share of what all spells per day would cost together:</p><table><tbody><tr><th>Class level</th><th>Share</th></tr><tr><td>1-3</td><td>100%</td></tr><tr><td>4-5</td><td>85%</td></tr><tr><td>6-7</td><td>77.5%</td></tr><tr><td>8-12</td><td>80%</td></tr><tr><td>13-15</td><td>82.5%</td></tr><tr><td>16-18</td><td>80%</td></tr><tr><td>19-20</td><td>82.5%</td></tr></tbody></table>"
+      },
+      "sort": 800000
+    }
+  ]
+}

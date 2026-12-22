@@ -1,0 +1,43 @@
+<fieldset class="pf1sp-cast">
+  <legend>{{localize "PF1SP.Config.Title"}}</legend>
+  <div class="form-group">
+    <label for="{{id}}-pf1sp-metamagic">{{localize "PF1SP.Cast.Metamagic"}}</label>
+    <div class="form-fields">
+      <i class="fa-solid fa-wand-sparkles fa-fw" inert></i>
+      <input id="{{id}}-pf1sp-metamagic" type="number" min="0" max="9" step="1" data-field="metamagic" value="{{options.metamagic}}">
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="{{id}}-pf1sp-adjust" data-tooltip="PF1SP.Cast.AdjustHint">{{localize "PF1SP.Cast.Adjust"}}</label>
+    <div class="form-fields">
+      <i class="fa-solid fa-plus-minus fa-fw" inert></i>
+      <input id="{{id}}-pf1sp-adjust" type="number" step="1" data-field="adjust" value="{{options.adjust}}">
+    </div>
+  </div>
+  {{#if pearls}}
+  <div class="form-group">
+    <label for="{{id}}-pf1sp-pearl">{{localize "PF1SP.Cast.Pearl"}}</label>
+    <div class="form-fields">
+      <i class="fa-regular fa-gem fa-fw" inert></i>
+      <select id="{{id}}-pf1sp-pearl" data-field="pearl">{{selectOptions pearls selected=options.pearl blank=""}}</select>
+    </div>
+  </div>
+  {{/if}}
+  <div class="form-group stacked">
+    {{#if canReduce}}
+    <label class="checkbox" data-tooltip="PF1SP.Cast.ReducedHint">
+      <input type="checkbox" data-field="reduced" {{checked options.reduced}}> <span class="label">{{localize "PF1SP.Cast.Reduced"}}</span>
+    </label>
+    {{/if}}
+    {{#each pools}}
+    <label class="checkbox">
+      <input type="checkbox" data-pool="{{id}}" {{checked checked}}> <span class="label">{{name}} ({{value}})</span>
+    </label>
+    {{/each}}
+  </div>
+  <p class="pf1sp-preview{{#if short}} short{{/if}}" data-tooltip-text="{{costDetails}}">
+    <strong>{{localize "PF1.SpellPoints.Cost"}}: {{cost}}</strong>
+    {{#if sources}}<span>({{sources}})</span>{{/if}}
+    {{#if saveDC}}<span>{{localize "PF1SP.Cast.Save" dc=saveDC}}</span>{{/if}}
+  </p>
+</fieldset>

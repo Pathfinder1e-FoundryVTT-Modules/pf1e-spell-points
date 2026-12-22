@@ -1,0 +1,28 @@
+<div class="pf1sp-spend">
+  {{#if feats.length}}
+  <div class="form-group">
+    <label>{{localize "PF1SP.Spend.Feat"}}</label>
+    <div class="form-fields">
+      <select name="feat">
+        {{#each feats}}<option value="{{id}}">{{name}}</option>{{/each}}
+        <option value="">{{localize "PF1SP.Spend.Other"}}</option>
+      </select>
+    </div>
+  </div>
+  {{/if}}
+  <div class="form-group">
+    <label>{{localize "PF1SP.Spend.Reason"}}</label>
+    <div class="form-fields"><input type="text" name="reason"></div>
+  </div>
+  <div class="form-group">
+    <label>{{localize "PF1SP.Spend.Points"}}</label>
+    <div class="form-fields"><input type="number" name="points" min="1" step="1" value="{{points}}" autofocus></div>
+  </div>
+  {{#if pools.length}}
+  <div class="form-group stacked">
+    {{#each pools}}
+    <label class="checkbox"><input type="checkbox" data-pool="{{id}}"> {{name}} ({{value}})</label>
+    {{/each}}
+  </div>
+  {{/if}}
+</div>

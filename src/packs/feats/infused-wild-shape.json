@@ -1,0 +1,26 @@
+{
+  "_id": "yM92Llx1EBU9giTc",
+  "name": "Infused Wild Shape",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/natural-spell.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "+4 to a physical ability score in wild shape",
+      "value": "<p><strong>Prerequisites</strong>: Wis 13, 5 levels in a class that grants a spell point pool, wild shape class feature.</p><p><strong>Benefits</strong>: When you use wild shape, you can spend 3 spell points from your open or reserve pool to gain a +4 enhancement bonus to Strength, Dexterity or Constitution while in that form. Your score can not exceed the one of the creature whose form you take. From 11th level on, you can spend 6 points to increase two of these scores.</p><p>Points from the reserve pool carry the same risk of fatigue as casting a spell.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 3,
+        "step": 3,
+        "max": "3 + 3 * min(1, floor(@class.level / 11))"
+      }
+    }
+  }
+}

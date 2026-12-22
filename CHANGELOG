@@ -1,3 +1,16 @@
+## v2.0.0
+- Requires Foundry VTT v14 and Pathfinder 1e v12.1
+- Points per level now use the tables of the handbook. The old calculation is available as a setting
+- Add open and reserve pool, with saves against fatigue. The old rule for fatigued characters is available as a setting
+- Add special pools, such as for domains, arcane schools, bonded items, feats and favored class bonuses
+- Add metamagic, reduced caster level, cost adjustments and pearls of power to the attack dialog
+- Add dissonance by type of spellcaster, exempt spells, divine attunement, diminished spellcasting, overcasting and the limit for recently cast spells
+- Add spending points on feats and other abilities
+- Add compendiums with feats, class abilities, magic items, spells and rules
+- Add an API
+- Complete the German translation
+- Fix templates missing from releases
+
 ## v1.1.0
 - PathfinderV1 v11 compatibility
 

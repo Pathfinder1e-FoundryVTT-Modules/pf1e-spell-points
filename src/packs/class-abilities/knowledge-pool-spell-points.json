@@ -1,0 +1,18 @@
+{
+  "_id": "UN2v2ETiwOEP4xba",
+  "name": "Knowledge Pool (Spell Points)",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/blinding-critical.jpg",
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, when the magus regains their spell points, they can spend points of their arcane pool up to their Intelligence bonus. For each point, they can cast one spell of the magus spell list with spell points as if it were in their spellbook. This lasts until they next regain their spell points.</p>"
+    }
+  }
+}

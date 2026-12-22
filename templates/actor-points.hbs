@@ -1,0 +1,25 @@
+<div class="pf1sp-points">
+  <span class="pf1sp-pool-box" data-tooltip="PF1SP.OpenHint">
+    <span class="label">{{localize "PF1SP.Open"}}</span> <span class="value">{{sp.open.value}} / {{sp.open.max}}</span>
+  </span>
+  <span class="pf1sp-pool-box" data-tooltip="PF1SP.ReserveHint">
+    <span class="label">{{localize "PF1SP.Reserve"}}</span> <span class="value">{{sp.reserve.value}} / {{sp.reserve.max}}</span>
+  </span>
+  {{#each pools}}
+  <span class="pf1sp-pool-box{{#unless usable}} inactive{{/unless}}">
+    {{#if hasToggle}}<input type="checkbox" data-pool="{{id}}" data-field="active" {{checked active}} data-tooltip="PF1SP.Pool.Active">{{/if}}
+    <span class="label">{{name}}</span>
+    <input type="number" min="0" max="{{max}}" step="1" data-pool="{{id}}" data-field="value" value="{{value}}" aria-label="{{name}}">
+    <span class="value">/ {{max}}</span>
+  </span>
+  {{/each}}
+  {{#if overcasts}}
+  <span class="pf1sp-pool-box warning">{{localize "PF1SP.Overcast.Count"}} {{overcasts}}</span>
+  {{/if}}
+  <span class="pf1sp-buttons">
+    <a data-pf1sp-action="spend" data-tooltip="PF1SP.Spend.Hint"><i class="fa-solid fa-hand-sparkles fa-fw" inert></i></a>
+    {{#if casts}}
+    <a data-pf1sp-action="reset" data-tooltip="PF1SP.Reset.Hint"><i class="fa-solid fa-rotate-left fa-fw" inert></i></a>
+    {{/if}}
+  </span>
+</div>

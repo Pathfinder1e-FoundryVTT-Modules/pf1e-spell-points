@@ -1,0 +1,18 @@
+{
+  "_id": "ZWBMlUcs2sBRxDPH",
+  "name": "Spontaneous Casting (Druid) (Spell Points)",
+  "type": "feat",
+  "img": "systems/pf1/icons/skills/blue_02.jpg",
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "value": "<p>A druid is always attuned to all <em>summon nature's ally</em> spells, and casting them causes no eldritch dissonance.</p>",
+      "instructions": "<p>Applied automatically by the name of the spell.</p>"
+    }
+  }
+}

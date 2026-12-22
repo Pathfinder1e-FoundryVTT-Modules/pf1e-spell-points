@@ -1,0 +1,18 @@
+{
+  "_id": "0r5zaMB3iWgkSR1y",
+  "name": "Spontaneous Casting (Cleric) (Spell Points)",
+  "type": "feat",
+  "img": "systems/pf1/icons/items/inventory/pearl.jpg",
+  "system": {
+    "subType": "classFeat",
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>A good cleric, or a neutral cleric of a good deity, is always attuned to all <em>cure</em> spells, and casting them causes no eldritch dissonance. A <em>cure</em> spell is any spell with \"cure\" in its name.</p><p>For an evil cleric, or a neutral cleric of an evil deity, the same applies to <em>inflict</em> spells.</p><p>A neutral cleric of a neutral deity chooses one of the two. The choice is permanent, and also decides if they channel positive or negative energy.</p>",
+      "instructions": "<em>Cure</em> spells are exempt by default. For <em>inflict</em> spells, enter \"inflict\" as <em>Spells without dissonance</em> in the options of your spellcasting."
+    }
+  }
+}

@@ -1,0 +1,153 @@
+<fieldset class="pf1sp-config">
+  <legend class="form-header">{{localize "PF1SP.Config.Title"}}</legend>
+
+  <div class="form-group slim">
+    <label for="pf1sp-enabled">{{localize "PF1SP.Config.Enabled.Label"}}</label>
+    <div class="form-fields"><input id="pf1sp-enabled" type="checkbox" data-flag="enabled" {{checked enabled}}></div>
+    <p class="hint">{{localize "PF1SP.Config.Enabled.Hint"}}</p>
+  </div>
+
+  {{#if enabled}}
+  <p class="pf1sp-summary">
+    {{localize "PF1SP.Open"}} {{sp.open.value}} / {{sp.open.max}},
+    {{localize "PF1SP.Reserve"}} {{sp.reserve.value}} / {{sp.reserve.max}}
+  </p>
+
+  <div class="form-group">
+    <label>{{localize "PF1SP.Config.Progression.Label"}}</label>
+    <div class="form-fields"><select data-flag="progression">{{selectOptions progressions selected=config.progression}}</select></div>
+    <p class="hint">{{localize "PF1SP.Config.Progression.Hint"}}</p>
+  </div>
+
+  {{#if custom}}
+  <div class="form-group">
+    <label>{{localize "PF1SP.Config.CustomTable.Label"}}</label>
+    <div class="form-fields"><input type="text" data-flag="customTable" value="{{config.customTable}}" placeholder="0, 2, 4, 6"></div>
+    <p class="hint">{{localize "PF1SP.Config.CustomTable.Hint"}}</p>
+  </div>
+  {{/if}}
+
+  <div class="form-group">
+    <label>{{localize "PF1SP.Config.ExtraPoints.Label"}}</label>
+    <div class="form-fields"><input type="text" data-flag="extraPoints" value="{{config.extraPoints}}" placeholder="{{localize "PF1.Formula"}}"></div>
+    <p class="hint">{{localize "PF1SP.Config.ExtraPoints.Hint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "PF1SP.Config.Dissonance.Label"}}</label>
+    <div class="form-fields"><select data-flag="dissonance">{{selectOptions dissonances selected=config.dissonance}}</select></div>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "PF1SP.Config.Exempt.Label"}}</label>
+    <div class="form-fields"><input type="text" data-flag="exempt" value="{{config.exempt}}" placeholder="{{exemptPlaceholder}}"></div>
+    <p class="hint">{{localize "PF1SP.Config.Exempt.Hint"}}</p>
+  </div>
+
+  <div class="form-group stacked">
+    <label class="checkbox" data-tooltip="PF1SP.Config.Aptitude.Hint">
+      <input type="checkbox" data-flag="aptitude" {{checked config.aptitude}}> {{localize "PF1SP.Config.Aptitude.Label"}}
+    </label>
+    <label class="checkbox" data-tooltip="PF1SP.Config.Blend.Hint">
+      <input type="checkbox" data-flag="blend" {{checked config.blend}}> {{localize "PF1SP.Config.Blend.Label"}}
+    </label>
+    <label class="checkbox" data-tooltip="PF1SP.Config.Diminished.Hint">
+      <input type="checkbox" data-flag="diminished" {{checked config.diminished}}> {{localize "PF1SP.Config.Diminished.Label"}}
+    </label>
+    <label class="checkbox" data-tooltip="PF1SP.Config.NoReserve.Hint">
+      <input type="checkbox" data-flag="noReserve" {{checked config.noReserve}}> {{localize "PF1SP.Config.NoReserve.Label"}}
+    </label>
+    <label class="checkbox" data-tooltip="PF1SP.Config.FreeCantrips.Hint">
+      <input type="checkbox" data-flag="freeCantrips" {{checked config.freeCantrips}}> {{localize "PF1SP.Config.FreeCantrips.Label"}}
+    </label>
+    <label class="checkbox" data-tooltip="PF1SP.Config.KeepDissonance.Hint">
+      <input type="checkbox" data-flag="keepDissonance" {{checked config.keepDissonance}}> {{localize "PF1SP.Config.KeepDissonance.Label"}}
+    </label>
+  </div>
+
+  <details class="pf1sp-advanced">
+    <summary>{{localize "PF1SP.Config.Advanced"}}</summary>
+    <div class="form-group">
+      <label>{{localize "PF1SP.Config.OpenPercent.Label"}}</label>
+      <div class="form-fields"><input type="number" step="1" data-flag="openPercent" value="{{config.openPercent}}"></div>
+      <p class="hint">{{localize "PF1SP.Config.OpenPercent.Hint"}}</p>
+    </div>
+    <div class="form-group">
+      <label>{{localize "PF1SP.Config.OpenBonus.Label"}}</label>
+      <div class="form-fields"><input type="text" data-flag="openBonus" value="{{config.openBonus}}" placeholder="{{localize "PF1.Formula"}}"></div>
+    </div>
+    <div class="form-group">
+      <label>{{localize "PF1SP.Config.ReserveBonus.Label"}}</label>
+      <div class="form-fields"><input type="text" data-flag="reserveBonus" value="{{config.reserveBonus}}" placeholder="{{localize "PF1.Formula"}}"></div>
+    </div>
+    <div class="form-group">
+      <label>{{localize "PF1SP.Config.SaveBonus.Label"}}</label>
+      <div class="form-fields"><input type="text" data-flag="saveBonus" value="{{config.saveBonus}}" placeholder="{{localize "PF1.Formula"}}"></div>
+    </div>
+    <div class="form-group">
+      <label>{{localize "PF1SP.Config.AttunementBonus.Label"}}</label>
+      <div class="form-fields"><input type="text" data-flag="attunementBonus" value="{{config.attunementBonus}}" placeholder="{{localize "PF1.Formula"}}"></div>
+      <p class="hint">{{localize "PF1SP.Config.AttunementBonus.Hint"}}</p>
+    </div>
+    <div class="form-group">
+      <label>{{localize "PF1SP.Config.Locked.Label"}}</label>
+      <div class="form-fields"><input type="number" min="0" step="1" data-flag="locked" value="{{config.locked}}"></div>
+      <p class="hint">{{localize "PF1SP.Config.Locked.Hint"}}</p>
+    </div>
+  </details>
+
+  <h4 class="pf1sp-heading">{{localize "PF1SP.Pool.Title"}}</h4>
+  <p class="hint">{{localize "PF1SP.Pool.Hint"}}</p>
+  {{#each pools}}
+  <div class="pf1sp-pool">
+    <div class="flexrow">
+      <input type="text" data-pool="{{id}}" data-field="name" value="{{name}}" aria-label="{{localize "PF1.Name"}}">
+      <input type="text" class="formula" data-pool="{{id}}" data-field="formula" value="{{formula}}" placeholder="{{localize "PF1.Formula"}}" aria-label="{{localize "PF1.Formula"}}">
+      <span class="pf1sp-pool-value">{{value}} / {{max}}</span>
+      <a data-pool-action="delete" data-id="{{id}}" data-tooltip="PF1SP.Pool.Delete"><i class="fa-solid fa-trash fa-fw" inert></i></a>
+    </div>
+    <div class="flexrow">
+      <select data-pool="{{id}}" data-field="filter" data-tooltip="PF1SP.Pool.Filter.Hint">{{selectOptions ../filters selected=filter}}</select>
+      {{#if needsSchool}}
+      <select data-pool="{{id}}" data-field="school">
+        <option value=""></option>
+        {{#each ../schools}}
+        <optgroup label="{{label}}">{{selectOptions choices selected=../school}}</optgroup>
+        {{/each}}
+      </select>
+      {{/if}}
+      <select data-pool="{{id}}" data-field="condition" data-tooltip="PF1SP.Pool.Condition.Hint">{{selectOptions ../conditions selected=condition}}</select>
+    </div>
+    <div class="flexrow">
+      <label class="checkbox" data-tooltip="PF1SP.Pool.Exclusive.Hint">
+        <input type="checkbox" data-pool="{{id}}" data-field="exclusive" {{checked exclusive}}> {{localize "PF1SP.Pool.Exclusive.Label"}}
+      </label>
+      <label class="checkbox" data-tooltip="PF1SP.Pool.Temporary.Hint">
+        <input type="checkbox" data-pool="{{id}}" data-field="temporary" {{checked temporary}}> {{localize "PF1SP.Pool.Temporary.Label"}}
+      </label>
+    </div>
+  </div>
+  {{/each}}
+  <div class="flexrow pf1sp-pool-add">
+    <select data-preset>{{selectOptions presets selected="custom"}}</select>
+    <button type="button" data-pool-action="add"><i class="fa-solid fa-plus" inert></i> {{localize "PF1SP.Pool.Add"}}</button>
+  </div>
+
+  {{#if levels.length}}
+  <details class="pf1sp-known">
+    <summary>{{localize "PF1SP.Config.Known.Label"}}</summary>
+    <p class="hint">{{localize "PF1SP.Config.Known.Hint"}}</p>
+    <div class="form-group">
+      <label>{{localize "PF1.All"}}</label>
+      <div class="form-fields"><input type="text" class="formula" data-path="system.preparation.formula" value="{{knownFormula}}" placeholder="0"></div>
+    </div>
+    {{#each levels}}
+    <div class="form-group">
+      <label>{{label}}</label>
+      <div class="form-fields"><input type="text" class="formula" data-path="system.levels.{{level}}.preparedFormula" value="{{formula}}" placeholder="0"></div>
+    </div>
+    {{/each}}
+  </details>
+  {{/if}}
+  {{/if}}
+</fieldset>

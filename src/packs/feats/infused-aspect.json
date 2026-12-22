@@ -1,0 +1,26 @@
+{
+  "_id": "VgSvC6LD9jJtyOi9",
+  "name": "Infused Aspect",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/leadership.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Spell points for a temporary evolution",
+      "value": "<p><strong>Prerequisites</strong>: Cha 13, 1 level in a class that grants a spell point pool, eidolon class feature.</p><p><strong>Benefits</strong>: You can spend spell points to gain a 1-point evolution for your eidolon. You must meet its requirements and can not choose skilled, for 1 minute. The first use each day costs 1 spell point, and every further use on the same day costs 1 point more than the one before. Using this ability again ends its earlier effect.</p><p>You can not spend more spell points on one use than half your caster level (rounded up). Points from the reserve pool carry the same risk of fatigue as casting a spell.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet. The rising cost is tracked and reset by resting.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 1,
+        "escalating": true,
+        "max": "ceil(@cl / 2)"
+      }
+    }
+  }
+}

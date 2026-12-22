@@ -1,0 +1,21 @@
+{
+  "_id": "syQYV6yzwVsVCovN",
+  "name": "Favored Class Bonus: Inquisitor",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/iron-will.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": [
+        "Inquisitor"
+      ]
+    },
+    "description": {
+      "value": "<p>You gain a +1/4 bonus on Will saves against fatigue and exhaustion from using points of your reserve pool.</p>",
+      "instructions": "<p>Enter <code>floor(@class.fc.alt / 4)</code> as <em>Bonus on Will saves</em>.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "IATr2aSYVekL8iLV",
+  "name": "Metamastery",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/quicken-spell.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Metamagic does not increase casting time",
+      "value": "<p><strong>Prerequisites</strong>: Int 13, 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: Metamagic does not increase the casting time of spells you cast with spell points.</p><p><strong>Normal</strong>: Metamagic turns a casting time of a standard action into a full-round action, and adds a full-round action to longer casting times.</p>",
+      "instructions": "<p>Applied automatically: chat cards no longer show the longer casting time.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "feature": "metamastery"
+    }
+  }
+}
