@@ -95,8 +95,14 @@ export function onRenderChatMessage(message, html) {
   const strain = message.flags[MODULE_ID]?.strain;
   if (!button || !strain) return;
 
-  const profile = fromUuidSync(strain.profile);
-  button.disabled = !!strain.done || !profile?.isOwner;
+  // Anyone can create a message with these flags, so its author has to own the character it affects
+  const profile = fromUuidSync(strain.profile, { strict: false });
+  const actor = profile?.actor;
+  const valid = Number.isInteger(strain.points) && strain.points > 0
+    && !!actor && managedProfiles(actor).includes(profile)
+    && !!message.author && actor.testUserPermission(message.author, "OWNER");
+  button.disabled = !!strain.done || !valid || !profile.isOwner;
+  if (!valid) return;
   button.addEventListener("click", async () => {
     button.disabled = true;
     const result = await resolveStrain(profile, strain.points);

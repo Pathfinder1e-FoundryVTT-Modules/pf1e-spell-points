@@ -127,7 +127,8 @@ function addGenericPropertyLabels(wrapped, ...args) {
   const labels = wrapped(...args);
   const use = getUse(this);
   if (!use?.plan) return labels;
-  if (use.plan.cost > 0) labels.push(...use.notes);
+  // The system's chat cards do not escape labels, and pools and pearls can have any name
+  if (use.plan.cost > 0) labels.push(...use.notes.map((note) => foundry.utils.escapeHTML(note)));
   if (use.options.reduced) labels.push(game.i18n.localize("PF1SP.Cast.Reduced"));
   if (use.options.metamagic > 0 && setting("metamagicTime") && !hasFeature(this.actor, FEATURES.metamastery)) {
     labels.push(game.i18n.localize("PF1SP.Cast.MetamagicTime"));
@@ -243,7 +244,7 @@ export async function spendPoints(profile, points, { pools = [], reason = "", ke
   await commitPlan(result);
   await ChatMessage.implementation.create({
     speaker: ChatMessage.implementation.getSpeaker({ actor: profile.actor }),
-    content: `<p>${game.i18n.format("PF1SP.Spend.Message", { points, reason: foundry.utils.escapeHTML(reason || profile.name) })}</p><p>${sources}</p>`,
+    content: `<p>${game.i18n.format("PF1SP.Spend.Message", { points, reason: foundry.utils.escapeHTML(reason || profile.name) })}</p><p>${foundry.utils.escapeHTML(sources)}</p>`,
   });
   await handleStrain(profile, result.reserve);
   return true;
