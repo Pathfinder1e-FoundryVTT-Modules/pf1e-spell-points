@@ -1,0 +1,26 @@
+{
+  "_id": "y9y0tIxJK5mkTjYK",
+  "name": "Favored Class Bonus: Witch",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/command-undead.png",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": [
+        "Witch"
+      ]
+    },
+    "description": {
+      "value": "<p>You gain a pool of patron points with 0.75 spell points per level with this bonus. It pays for spells you gain from your patron. It works like a cleric's domain pool.</p>",
+      "instructions": "<p>Adding this bonus creates the pool.</p><p>Assign the pool to these spells in their details.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "pool": "patron"
+    }
+  }
+}

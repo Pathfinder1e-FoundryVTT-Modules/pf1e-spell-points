@@ -1,0 +1,19 @@
+{
+  "_id": "pvKkd5hIXEpSRdAT",
+  "name": "Favored Class Bonus: Human",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/diehard.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": []
+    },
+    "description": {
+      "value": "<p>Select a pool other than your open and reserve pools. It loses 1 spell point, and your open pool and your reserve pool each gain 0.5 spell points.</p>",
+      "instructions": "<p>Subtract <code>@class.fc.alt</code> from the formula of the pool, and enter <code>0.5 * @class.fc.alt</code> as bonus of the open and the reserve pool.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

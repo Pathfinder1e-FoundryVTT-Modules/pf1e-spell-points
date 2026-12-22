@@ -1,0 +1,21 @@
+{
+  "_id": "q3rdBKwsI9BHpQbK",
+  "name": "Favored Class Bonus: Magus",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/improved-counterspell.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": [
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>Once per day, you can spend points of your arcane pool to restore twice as many spell points to your open pool. You can not spend more points than the number of times you selected this bonus.</p>",
+      "instructions": "<p>Edit the current spell points on the Spells tab.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

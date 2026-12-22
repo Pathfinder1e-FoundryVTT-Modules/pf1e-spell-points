@@ -1,0 +1,22 @@
+{
+  "_id": "fMY06oSMP4BxnK9C",
+  "name": "Extra Spell Points",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/extra-channel.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Half your caster level in additional spell points",
+      "value": "<p><strong>Prerequisites</strong>: 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: You gain spell points equal to half your caster level (minimum 1). Half of them go to your open pool and half to your reserve pool. If several of your classes grant spell points, choose one of them. The choice is permanent.</p><p><strong>Special</strong>: You can take this feat several times. Its effects stack.</p>",
+      "instructions": "<p>Applied automatically. With several classes, choose one in the details of this feat.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "feature": "extraSpellPoints"
+    }
+  }
+}

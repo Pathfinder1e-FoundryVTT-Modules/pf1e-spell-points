@@ -1,0 +1,24 @@
+{
+  "_id": "hYDllgQeSo7aOzfn",
+  "name": "Eldritch Knack",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/skill-focus.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "+2 on a class skill per spell point",
+      "value": "<p><strong>Prerequisites</strong>: Int, Wis or Cha 13, 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: Once per round as a free action, you can spend spell points from any pool before you make a check with a class skill. You gain a bonus on the check equal to twice the points spent. You can not spend more points than you have ranks in the skill.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 1
+      }
+    }
+  }
+}

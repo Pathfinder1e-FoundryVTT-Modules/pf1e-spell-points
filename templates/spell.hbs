@@ -1,0 +1,26 @@
+<div class="pf1sp-spell">
+  <div class="form-group">
+    <label>{{localize "PF1SP.Spell.Casts.Label"}}</label>
+    <div class="form-fields"><input type="number" min="0" step="1" data-field="casts" value="{{casts}}"></div>
+    <p class="hint">{{#if exempt}}{{localize "PF1SP.Spell.Casts.Exempt"}}{{else}}{{localize "PF1SP.Spell.Casts.Hint"}}{{/if}}</p>
+  </div>
+  <div class="form-group">
+    <label>{{localize "PF1SP.Spell.Dissonance.Label"}}</label>
+    <div class="form-fields"><select data-flag="dissonance">{{selectOptions dissonances selected=flags.dissonance}}</select></div>
+  </div>
+  <div class="form-group">
+    <label>{{localize "PF1SP.Spell.SameAs.Label"}}</label>
+    <div class="form-fields"><select data-flag="sameAs">{{selectOptions spells selected=flags.sameAs blank=""}}</select></div>
+    <p class="hint">{{localize "PF1SP.Spell.SameAs.Hint"}}</p>
+  </div>
+  <div class="form-group stacked">
+    <label class="checkbox" data-tooltip="PF1SP.Spell.Focus.Hint">
+      <input type="checkbox" data-flag="focus" {{checked flags.focus}}> {{localize "PF1SP.Spell.Focus.Label"}}
+    </label>
+    {{#each pools}}
+    <label class="checkbox" data-tooltip="PF1SP.Spell.Pool.Hint">
+      <input type="checkbox" data-field="pool" value="{{id}}" {{checked checked}}> {{name}}
+    </label>
+    {{/each}}
+  </div>
+</div>

@@ -1,0 +1,25 @@
+{
+  "_id": "hJWWmIOFwqt3uAaa",
+  "name": "Eldritch Aspect",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/animal-affinity.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "3 spell points for the benefit of a familiar",
+      "value": "<p><strong>Prerequisites</strong>: 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: You can spend 3 spell points from any pool to take on a magical totem of a creature that a wizard could have as a familiar. Your head, and possibly your hands and other features, resemble that creature, and you gain the bonus its master would gain.</p><p>The aspect lasts until you dismiss it as a free action or regain your spell points. You can take on several aspects by paying for each of them.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 3,
+        "step": 3
+      }
+    }
+  }
+}

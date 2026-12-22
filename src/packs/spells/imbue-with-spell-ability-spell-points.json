@@ -1,0 +1,60 @@
+{
+  "_id": "yB0FEFCwT1HdsFlG",
+  "name": "Imbue with Spell Ability (Spell Points)",
+  "type": "spell",
+  "img": "icons/magic/light/beam-rays-blue.webp",
+  "system": {
+    "level": 4,
+    "school": "evo",
+    "learnedAt": {
+      "class": {
+        "cleric": 4,
+        "oracle": 4
+      },
+      "domain": {
+        "Community": 4,
+        "Magic": 4
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "divineFocus": 1
+    },
+    "actions": {
+      "9MB73MAw2TXIaERa": {
+        "_id": "9MB73MAw2TXIaERa",
+        "name": "Use",
+        "activation": {
+          "cost": 10,
+          "type": "minute",
+          "unchained": {
+            "cost": 10,
+            "type": "minute"
+          }
+        },
+        "actionType": "spellsave",
+        "duration": {
+          "units": "spec",
+          "value": "permanent until discharged"
+        },
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "type": "will",
+          "description": "Will negates",
+          "harmless": true
+        },
+        "target": {
+          "value": "creature touched; see text"
+        }
+      }
+    },
+    "description": {
+      "summary": "Transfer spells to a creature.",
+      "value": "<p>You give another creature the ability to cast one or more of your spells. It needs an Intelligence score of at least 5 and a Wisdom score of at least 9. Only cleric spells you are attuned to from the schools of abjuration, divination and conjuration (healing) can be transferred. The Hit Dice of the creature limit the number of spells, even with several castings of <em>imbue with spell ability</em>.</p><table><tbody><tr><th>Hit Dice</th><th>Imbued spells</th></tr><tr><td>2 or fewer</td><td>One 1st-level spell</td></tr><tr><td>3-4</td><td>One or two 1st-level spells</td></tr><tr><td>5 or more</td><td>One or two 1st-level spells and one 2nd-level spell</td></tr></tbody></table><p>You pay the spell points for <em>imbue with spell ability</em> and for each transferred spell. Range, duration, area and other variable values of the transferred spells depend on your level.</p><p>Until the creature has used the spells or dies, or until you dismiss this spell, you can neither regain the spell points spent on it nor attune to another spell in its place. You stay responsible to your deity for the use of the spells. If you can no longer cast as many 4th-level spells as you have active castings of this spell, the most recent ones end.</p><p>The creature must be able to speak for verbal components, to move freely for somatic components, and needs any material components and focuses.</p>",
+      "instructions": "<p>Enter the spent points as <em>Bound points</em> in the options of your spellcasting as long as the spell lasts. Resting does not restore that many points.</p>"
+    }
+  }
+}

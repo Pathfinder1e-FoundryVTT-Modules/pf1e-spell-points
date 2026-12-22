@@ -1,0 +1,22 @@
+{
+  "_id": "p1ql90JG0dHct174",
+  "name": "Eldritch Aptitude",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/magical-aptitude.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "More bonus spell points from a high ability score",
+      "value": "<p><strong>Prerequisites</strong>: 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: The bonus spell points from your spellcasting ability score are limited by your caster level instead of your highest spell level. Once your caster level is 10 or higher, you gain your spellcasting ability modifier in spell points a second time.</p>",
+      "instructions": "<p>Applied automatically to all spellcasting classes that use spell points.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "feature": "eldritchAptitude"
+    }
+  }
+}

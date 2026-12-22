@@ -1,0 +1,25 @@
+{
+  "_id": "HiF0CKhkFV4J7NG4",
+  "name": "Eldritch Insight",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/alertness.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Spell points as a bonus on Wis checks",
+      "value": "<p><strong>Prerequisites</strong>: Wis 17, 1 level in a class that grants bonus spell points for a high Wisdom.</p><p><strong>Benefits</strong>: Your spell power supports your senses and hunches. When you make a Wisdom check or a Wisdom-based skill check, you can spend spell points to gain a competence bonus equal to the points spent. You can not spend more than half your level (rounded up) on one check.</p><p>Points from the reserve pool carry the same risk of fatigue as casting a spell.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 1,
+        "max": "ceil(@attributes.hd.total / 2)"
+      }
+    }
+  }
+}

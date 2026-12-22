@@ -1,0 +1,21 @@
+{
+  "_id": "6t6zv9CFbNUh7UF4",
+  "name": "Favored Class Bonus: Cleric",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/turn-undead.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>Your domain pool gains 0.75 spell points.</p>",
+      "instructions": "<p>Add <code>+ floor(0.75 * @class.fc.alt)</code> to the formula of the domain pool.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

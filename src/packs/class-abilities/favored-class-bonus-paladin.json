@@ -1,0 +1,21 @@
+{
+  "_id": "m0BkMJC1rGM7r9eM",
+  "name": "Favored Class Bonus: Paladin",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/extra-lay-on-hands.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": [
+        "Paladin"
+      ]
+    },
+    "description": {
+      "value": "<p>Your reserve pool gains 0.75 spell points.</p>",
+      "instructions": "<p>Enter <code>0.75 * @class.fc.alt</code> as bonus of the reserve pool.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

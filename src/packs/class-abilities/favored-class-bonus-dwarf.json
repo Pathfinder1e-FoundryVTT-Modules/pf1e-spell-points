@@ -1,0 +1,19 @@
+{
+  "_id": "Dpj6kXtvugM6gdZs",
+  "name": "Favored Class Bonus: Dwarf",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/great-fortitude.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": []
+    },
+    "description": {
+      "value": "<p>The share of your spell points in the open pool increases by 1.5 percentage points. The reserve pool shrinks accordingly.</p>",
+      "instructions": "<p>Enter the total as <em>Additional open share</em> in the options of your spellcasting. It accepts whole numbers, so round down.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

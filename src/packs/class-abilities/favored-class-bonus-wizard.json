@@ -1,0 +1,21 @@
+{
+  "_id": "og14r9dmxfajMdlO",
+  "name": "Favored Class Bonus: Wizard",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/scribe-scroll.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": [
+        "Wizard"
+      ]
+    },
+    "description": {
+      "value": "<p>Select a spell of your favored school or element. Repeated castings of it increase its cost by only 1 point each, like for a spontaneous spellcaster. If you have no favored school or element, choose one with the first spell and keep to it.</p>",
+      "instructions": "<p>Set the dissonance of the spell to <em>Like a spontaneous caster</em>.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "jWnlnp9reln7S5ZP",
+  "name": "Infused Performance",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/extra-performance.png",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "+4 effective level for a bardic performance",
+      "value": "<p><strong>Prerequisites</strong>: Cha 13, 3 levels in a class that grants a spell point pool, bardic performance class feature.</p><p><strong>Benefits</strong>: When you start or maintain a bardic performance, you can spend 2 spell points from your open or reserve pool to increase your effective bard level by 4 for its effects. This lasts until the start of your next turn, and you can pay again each round.</p><p>If you maintain several performances, pay for each of them separately. You can not spend more than half your caster level (rounded up) per round. Points from the reserve pool carry the same risk of fatigue as casting a spell.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 2,
+        "step": 2,
+        "max": "ceil(@cl / 2)"
+      }
+    }
+  }
+}

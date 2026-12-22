@@ -1,0 +1,26 @@
+{
+  "_id": "zB7iecIJNS9tD3qf",
+  "name": "Favored Class Bonus: Summoner",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/augument-summoning.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<p>You gain a pool of eidolon points with 0.75 spell points per level with this bonus. It pays for spells that target only your eidolon. It works like a cleric's domain pool.</p>",
+      "instructions": "<p>Adding this bonus creates the pool.</p><p>Activate the pool when it applies.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "pool": "eidolon"
+    }
+  }
+}

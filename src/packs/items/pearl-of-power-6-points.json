@@ -1,0 +1,51 @@
+{
+  "_id": "1l6FHTvym2MgkJTB",
+  "name": "Pearl of Power, 6 Points",
+  "type": "equipment",
+  "img": "icons/commodities/gems/pearl-turquoise.webp",
+  "system": {
+    "subType": "wondrous",
+    "slot": "slotless",
+    "cl": 17,
+    "aura": {
+      "school": "trs"
+    },
+    "price": {
+      "base": 36000,
+      "unit": "gp"
+    },
+    "creation": {
+      "cost": {
+        "value": 18000,
+        "unit": "gp"
+      },
+      "description": "<p>Craft Wondrous Item, creator must be able to cast 6th-level spells</p>"
+    },
+    "description": {
+      "value": "<p>This pearl holds 6 spell points per day. Its possessor can use them to pay all or part of the cost of a spell. Only one pearl of power can be used for a single spell.</p>",
+      "instructions": "<p>Choose the pearl in the attack dialog of a spell.</p>"
+    },
+    "unidentified": {
+      "name": "Pearl",
+      "price": {
+        "base": 0,
+        "unit": "gp"
+      }
+    },
+    "hp": {
+      "base": 1
+    },
+    "equipped": false,
+    "quantity": 1,
+    "uses": {
+      "per": "day",
+      "maxFormula": "6",
+      "value": 6
+    }
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "feature": "pearlOfPower"
+    }
+  }
+}

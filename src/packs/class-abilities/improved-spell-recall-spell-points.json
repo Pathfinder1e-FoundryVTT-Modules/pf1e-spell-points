@@ -1,0 +1,19 @@
+{
+  "_id": "FI0JDclGPQ4nmFb4",
+  "name": "Improved Spell Recall (Spell Points)",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/extra-lay-on-hands.jpg",
+  "system": {
+    "subType": "classFeat",
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>From 11th level on, when the magus uses spell recall, the cost of all spells of the same level is reset instead of the cost of a single spell.</p>",
+      "instructions": "<p>Choose the spell level with <em>Remove Dissonance</em> on the Spells tab.</p>"
+    }
+  }
+}

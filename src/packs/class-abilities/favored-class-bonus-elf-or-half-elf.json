@@ -1,0 +1,19 @@
+{
+  "_id": "B4lGjPGntJrFXP4l",
+  "name": "Favored Class Bonus: Elf or Half-Elf",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/maximize-spell.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": []
+    },
+    "description": {
+      "value": "<p>Select a metamagic feat that costs at least 2 additional spell points. Its cost is reduced by 1/4 point, to a minimum of 1. The level adjustment of the feat stays the same.</p>",
+      "instructions": "<p>Enter the discount as a negative <em>cost adjustment</em> in the attack dialog.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

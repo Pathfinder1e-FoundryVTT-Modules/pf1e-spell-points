@@ -1,0 +1,19 @@
+{
+  "_id": "Or6OOYwogmhq6k2E",
+  "name": "Favored Class Bonus: Universal",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/toughness.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": []
+    },
+    "description": {
+      "value": "<p>Your open pool and your reserve pool each gain 0.25 spell points.</p>",
+      "instructions": "<p>Enter <code>0.25 * @class.fc.alt</code> as bonus of the open and the reserve pool.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

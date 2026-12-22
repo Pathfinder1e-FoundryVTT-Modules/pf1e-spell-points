@@ -1,0 +1,22 @@
+{
+  "_id": "dfNkHLyaw16ZLVwY",
+  "name": "Magic of the Wild",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/self-suficient.jpg",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Additional spell points in a chosen terrain",
+      "value": "<p><strong>Prerequisites</strong>: Wis 13, nature bond or favored terrain class feature, 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: Choose a terrain from the ranger's list of favored terrains. If you have the favored terrain class feature, it must be one of yours. While you are in this terrain, you have a terrain pool with spell points equal to half your caster level (minimum 1). It can pay for any spell, alone or together with other points, and can not be used anywhere else.</p><p><strong>Special</strong>: You can take this feat several times. Each time, choose two more terrains. The size of the pool does not change.</p>",
+      "instructions": "<p>Adding this feat creates the terrain pool. Activate the pool on the Spells tab while you are in the right terrain.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "pool": "terrain"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "HA1SLB7RCQVyHGdx",
+  "name": "Favored Class Bonus: Druid",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/natural-spell.jpg",
+  "system": {
+    "subType": "misc",
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "value": "<p>Select a spell level. You can attune to 1 more spell of that level.</p>",
+      "instructions": "<p>Enter the number as <em>Additional attunement</em>. Use <code>@sl</code> to limit it to a spell level, such as <code>2 * eq(@sl, 3)</code>.</p><p>Count each level with this bonus as an <em>alternate</em> favored class bonus of the class.</p>"
+    },
+    "tags": [
+      "Favored Class Bonus"
+    ]
+  }
+}

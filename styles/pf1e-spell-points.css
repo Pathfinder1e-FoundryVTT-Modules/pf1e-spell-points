@@ -1,0 +1,118 @@
+.pf1 .pf1sp-config,
+.pf1 .pf1sp-spell {
+  .pf1sp-heading {
+    margin: 0.75rem 0 0;
+  }
+
+  .pf1sp-summary {
+    margin: 0;
+    font-weight: bold;
+  }
+
+  details > summary {
+    cursor: pointer;
+    margin: 0.5rem 0;
+  }
+
+  .pf1sp-pool {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--color-border);
+
+    .flexrow {
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    a,
+    .pf1sp-pool-value {
+      flex: none;
+    }
+  }
+
+  .pf1sp-pool-add {
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+}
+
+.pf1 .pf1sp-points {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem 1rem;
+  margin: 0.25rem 0;
+
+  .pf1sp-pool-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    white-space: nowrap;
+
+    &.inactive {
+      opacity: 0.6;
+    }
+
+    &.warning {
+      font-weight: bold;
+    }
+
+    .label {
+      font-weight: bold;
+    }
+
+    input[type="number"] {
+      width: 2.5rem;
+      height: 1.5rem;
+      text-align: center;
+    }
+
+    input[type="checkbox"] {
+      flex: none;
+      margin: 0;
+    }
+  }
+
+  .pf1sp-buttons {
+    display: inline-flex;
+    gap: 0.5rem;
+  }
+}
+
+.pf1 .pf1sp-attunement {
+  margin-left: 0.5rem;
+  font-size: 0.85em;
+  opacity: 0.8;
+
+  &.excess {
+    font-weight: bold;
+    opacity: 1;
+  }
+}
+
+.pf1 .pf1sp-cost {
+  padding: 0 0.25rem;
+  font-size: 0.85em;
+  white-space: nowrap;
+
+  &.increased {
+    font-weight: bold;
+  }
+
+  &.short {
+    opacity: 0.6;
+    text-decoration: line-through;
+  }
+}
+
+.pf1 .pf1sp-preview {
+  margin: 0.25rem 0 0;
+
+  &.short {
+    color: var(--color-level-error, #b22222);
+  }
+}

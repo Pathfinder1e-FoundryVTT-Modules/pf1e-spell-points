@@ -1,0 +1,25 @@
+{
+  "_id": "rzZBZPKLS3jZAFgm",
+  "name": "Infused Hex",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/command-undead.png",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Spell points strengthen hexes",
+      "value": "<p><strong>Prerequisites</strong>: Int 13, 1 level in a class that grants a spell point pool, hex class feature.</p><p><strong>Benefits</strong>: When you use a hex, you can spend spell points from your open or reserve pool on these effects:</p><ul><li>1 point: the range of a hex with a range of 30 feet increases by 15 feet. This can be bought several times.</li><li>1 point: a hex that heals or deals damage does so for 2 more points. This can be bought several times.</li><li>5 points: use the hex on a target a second time, even if it normally affects a target only once per day.</li></ul><p>You can not spend more than half your caster level (rounded up) on one hex. Points from the reserve pool carry the same risk of fatigue as casting a spell.</p>",
+      "instructions": "<p>Pay for it with <em>Spend Points</em> on the Spells tab of the actor sheet.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "spend": {
+        "cost": 1,
+        "max": "ceil(@cl / 2)"
+      }
+    }
+  }
+}

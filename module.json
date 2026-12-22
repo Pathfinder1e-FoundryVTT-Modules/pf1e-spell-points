@@ -1,10 +1,10 @@
 {
   "id": "pf1e-spell-points",
   "title": "Pathfinder 1e - Spell Points",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "compatibility": {
-    "minimum": "11",
-    "verified": "11"
+    "minimum": "14.370",
+    "verified": "14"
   },
   "relationships": {
     "systems": [
@@ -13,8 +13,8 @@
         "type": "system",
         "manifest": "https://gitlab.com/foundryvtt_pathfinder1e/foundryvtt-pathfinder1/-/releases/permalink/latest/downloads/system.json",
         "compatibility": {
-          "minimum": "9.6",
-          "verified": "9.7"
+          "minimum": "12.1",
+          "verified": "12.1"
         }
       }
     ],
@@ -25,7 +25,7 @@
       }
     ]
   },
-  "description": "Improve Spell Point support for Pathfinder 1e.",
+  "description": "Spell points for Pathfinder 1e, following the Houserule Handbooks: Spellpoints Compilation.",
   "authors": [
     {
       "name": "KitCat",
@@ -34,10 +34,10 @@
     }
   ],
   "esmodules": [
-    "modules/pf1e-spellPoints-main.mjs"
+    "modules/main.mjs"
   ],
   "styles": [
-    "styles/pf1e-spellPoints.css"
+    "styles/pf1e-spell-points.css"
   ],
   "languages": [
     {
@@ -51,10 +51,76 @@
       "path": "lang/de.json"
     }
   ],
+  "packs": [
+    {
+      "name": "feats",
+      "label": "Spell Point Feats",
+      "path": "packs/feats",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "class-abilities",
+      "label": "Spell Point Class Abilities",
+      "path": "packs/class-abilities",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "items",
+      "label": "Spell Point Magic Items",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "spells",
+      "label": "Spell Point Spells",
+      "path": "packs/spells",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rules",
+      "label": "Spell Point Rules",
+      "path": "packs/rules",
+      "type": "JournalEntry",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Spell Points",
+      "sorting": "m",
+      "packs": [
+        "feats",
+        "class-abilities",
+        "items",
+        "spells",
+        "rules"
+      ]
+    }
+  ],
   "readme": "README.md",
-  "license": "LICENSE",
-  "bugs": "https://github.com/KitCat420/pf1e-spell-points/issues",
-  "url": "#{URL}#",
-  "manifest": "#{MANIFEST}#",
-  "download": "#{DOWNLOAD}#"
+  "license": "LICENSE"
 }

@@ -1,0 +1,17 @@
+{
+  "_id": "p6AzyxlT6QkmIEbl",
+  "name": "Tantric Magic",
+  "type": "feat",
+  "img": "systems/pf1/icons/feats/endurance.png",
+  "system": {
+    "subType": "feat",
+    "description": {
+      "summary": "Restore spell points through intimacy",
+      "value": "<p><strong>Prerequisites</strong>: Cha 13, 1 level in a class that grants a spell point pool.</p><p><strong>Benefits</strong>: Intimacy with a partner restores your spell points. This takes 15 uninterrupted minutes per point. You choose the number of points in advance and need both a Charisma check and a Spellcraft check (DC 15 + points to restore). If either check fails, nothing is restored. The GM can allow a fitting Perform or Profession check instead of the Charisma check.</p><p>Any pool can be restored up to its normal maximum, but the open pool only once the reserve pool is full. The daily limit is half your caster level or your Charisma bonus, whichever is higher.</p><p>After an attempt, wait 1 hour and make a Constitution check against the DC of the last attempt before you can try again. If it fails, repeat it after another hour. The DC drops by 1 for each hour since the last attempt, and bonuses from Endurance apply.</p>",
+      "instructions": "<p>Edit the current spell points on the Spells tab to restore them. The reserve pool fills up first.</p>"
+    },
+    "tags": [
+      "Magic"
+    ]
+  }
+}

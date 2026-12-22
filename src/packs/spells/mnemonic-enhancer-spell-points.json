@@ -1,0 +1,59 @@
+{
+  "_id": "VifEEGemv7E8Us64",
+  "name": "Mnemonic Enhancer (Spell Points)",
+  "type": "spell",
+  "img": "icons/magic/defensive/armor-stone-skin.webp",
+  "system": {
+    "level": 4,
+    "school": "trs",
+    "sr": false,
+    "learnedAt": {
+      "class": {
+        "wizard": 4
+      }
+    },
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": true,
+      "focus": true
+    },
+    "materials": {
+      "value": "a piece of string, and ink of squid secretion mixed with black dragon's blood",
+      "focus": "an ivory plaque worth 50 gp"
+    },
+    "actions": {
+      "ezsbWsBRSkSHrUJM": {
+        "_id": "ezsbWsBRSkSHrUJM",
+        "name": "Use",
+        "activation": {
+          "cost": 10,
+          "type": "minute",
+          "unchained": {
+            "cost": 10,
+            "type": "minute"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    },
+    "description": {
+      "summary": "Remove eldritch dissonance of spells up to 3rd level.",
+      "value": "<p>You clear your aura of the eldritch dissonance of all spells of 3rd level and lower that you have cast since you last regained your spell points. Their costs return to the base cost, as if you had not cast them yet.</p>",
+      "instructions": "<p>The dissonance is removed automatically when the spell is cast.</p>"
+    }
+  },
+  "flags": {
+    "pf1e-spell-points": {
+      "resetsDissonance": 3
+    }
+  }
+}
