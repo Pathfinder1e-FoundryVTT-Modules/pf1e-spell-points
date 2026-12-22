@@ -94,9 +94,16 @@ happens to creatures immune to fatigue. Most of these can be changed for a singl
 
 ## Updating from version 1
 
-Make a backup of your world first. The system converts spellbooks to spellcasting items when a world is updated to its
-version 12. Spell points, extra points, Eldritch Aptitude and free cantrips are carried over. The castings of each spell
-and the Eldritch Focus checkbox are lost, so check Eldritch Focus again.
+1. Make a backup of your world.
+2. Update Foundry, the Pathfinder 1e system and this module, but don't open the world yet.
+3. Check on the setup screen that this module has version 2.0.0 or later. Then open the world as a GM.
+
+The order matters because the system converts spellbooks to spellcasting items when the world is first opened with its
+version 12. Foundry disables version 1 of this module during the upgrade. If version 2 is not installed by then, extra
+points, Eldritch Aptitude and free cantrips are lost, and you need the backup to get them back.
+
+Characters keep their spell points and these options. The castings of each spell and the Eldritch Focus checkbox are
+lost either way, so check Eldritch Focus again.
 
 Version 1 gave more points than the handbook at most levels, and fatigued characters could not cast with less than half
 of their points. To get this back, set "Points per level" to "Calculated, 100% (module version 1)" and enable "Tired
